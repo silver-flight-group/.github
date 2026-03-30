@@ -10,7 +10,7 @@ Built for marketing teams and creators who need quality and consistency, not jus
 
 <p align="center">
   <a href="https://dubcap.app">
-    <img src="profile/images/dubcap-product.png" alt="Dubcap — AI-assisted short-form video clipping" width="720">
+    <img src="images/dubcap-product.png" alt="Dubcap — AI-assisted short-form video clipping" width="720">
   </a>
 </p>
 
