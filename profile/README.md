@@ -21,8 +21,20 @@ Built for marketing teams and creators who need quality and consistency, not jus
 ### [kakaocli](https://github.com/silver-flight-group/kakaocli)
 CLI tool for KakaoTalk on macOS — read chats, search messages, send texts, and integrate with AI agents like Claude Code and Cursor. Install via Homebrew: `brew install silver-flight-group/tap/kakaocli`
 
+<p align="center">
+  <a href="https://github.com/silver-flight-group/kakaocli">
+    <img src="images/kakaocli-demo.svg" alt="kakaocli demo" width="720">
+  </a>
+</p>
+
 ### [silverclaw](https://github.com/silver-flight-group/silverclaw) *(coming soon)*
 Open-source multi-agent orchestration system — our alternative to OpenClaw. Built on [mcp_agent_mail](https://github.com/Dicklesworthstone/mcp_agent_mail), an email-like messaging system that lets AI agents coordinate asynchronously.
+
+<p align="center">
+  <a href="https://github.com/silver-flight-group/silverclaw">
+    <img src="images/silverclaw-agent-mail.png" alt="silverclaw — agent mail coordination" width="720">
+  </a>
+</p>
 
 ## Links
 
